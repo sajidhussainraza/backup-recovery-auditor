@@ -1,0 +1,7 @@
+{
+  "backup_age_hours": 6,
+  "encrypted": true,
+  "offsite_copies": 2,
+  "restore_test_age_days": 30,
+  "immutable_copies": 1
+}
